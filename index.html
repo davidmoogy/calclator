@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app">
+        <div class="shell">
+            <div class="brand">
+                <span class="dot"></span>
+                <span class="name">Calc</span>
+            </div>
+            <div class="display" role="group" aria-label="Calculator display">
+                <div class="history" id="history" aria-live="polite"></div>
+                <input type="text" id="result" class="result" inputmode="decimal" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Result" readonly>
+            </div>
+            <div class="keys" role="group" aria-label="Calculator keys">
+                <button data-action="clear" class="key key-func">AC</button>
+                <button data-action="delete" class="key key-func">DEL</button>
+                <button data-action="percent" class="key key-func">%</button>
+                <button data-action="operator" data-value="/" class="key key-op">÷</button>
+
+                <button data-action="digit" data-value="7" class="key">7</button>
+                <button data-action="digit" data-value="8" class="key">8</button>
+                <button data-action="digit" data-value="9" class="key">9</button>
+                <button data-action="operator" data-value="*" class="key key-op">×</button>
+
+                <button data-action="digit" data-value="4" class="key">4</button>
+                <button data-action="digit" data-value="5" class="key">5</button>
+                <button data-action="digit" data-value="6" class="key">6</button>
+                <button data-action="operator" data-value="-" class="key key-op">−</button>
+
+                <button data-action="digit" data-value="1" class="key">1</button>
+                <button data-action="digit" data-value="2" class="key">2</button>
+                <button data-action="digit" data-value="3" class="key">3</button>
+                <button data-action="operator" data-value="+" class="key key-op">+</button>
+
+                <button data-action="sign" class="key">±</button>
+                <button data-action="digit" data-value="0" class="key">0</button>
+                <button data-action="decimal" class="key">.</button>
+                <button data-action="equals" class="key key-eq">=</button>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+<style></style>
+</html>
+
